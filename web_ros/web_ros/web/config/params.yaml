@@ -1,0 +1,5 @@
+web_node:
+  url: "ws://58.48.53.254:50080/showroom-api/ws?deviceId="
+  port: 9000
+  sn: "123456789"
+  area_id: "123"

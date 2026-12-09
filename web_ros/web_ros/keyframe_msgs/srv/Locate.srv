@@ -1,0 +1,15 @@
+geometry_msgs/PoseWithCovarianceStamped pose
+#我的请求是变化状态
+#request
+---
+bool success
+uint8 error_code #错误码
+string message
+#Response
+# 0: OK
+# 1: INVALID_MSG
+# 2: FRAME_MISMATCH
+# 3: NODE_INACTIVE
+# 4: TF_LOOKUP_FAILED
+# 5: UNKNOWN_ERROR
+

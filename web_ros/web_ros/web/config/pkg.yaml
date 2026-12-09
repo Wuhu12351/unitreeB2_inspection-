@@ -1,0 +1,63 @@
+pkg_rtk:
+    path: "/home/xxx/rtk_ws"
+    pkg_name: "rtk"
+    node_name: ["rtk_node"]
+    launch_file: "rtk_launch.py"
+    script_path: ""
+    launch_param: ""
+    script_param: ""
+
+pkg_base:
+    path: "/home/unitree/UNITREE_B2_WS"
+    pkg_name: "unitree_driver"
+    node_name: ["base_to_link","c16/lslidar_driver_node","driver","pointcloud_to_laserscan","robot_state_publisher","twist_bridge"]
+    launch_file: "driver.launch.py "
+    script_path: ""
+    launch_param: ""
+    script_param: ""
+
+pkg_lidar:
+    path: "/home/firefly/ros2_ws"
+    pkg_name: "lslidar_cx_driver"
+    node_name: ["lslidar_node"]
+    launch_file: "lslidar_cx.launch"
+    script_path: ""
+    launch_param: ""
+    script_param: ""
+
+na_mapping:   # bev pcd start
+    path: "/home/unitree/UNITREE_B2_WS"
+    pkg_name: "slam_gmapping"
+    node_name: ["slam_gmapping"]
+    launch_file: "slam_gmapping.launch.py"
+    #执行一个保存地图的建图的操作
+    script_path: "/home/unitree/UNITREE_B2_WS/savemap.sh"
+    launch_param: ""
+    script_param: ""
+
+topological_grid:  #pgm
+    path: "/home/unitree/UNITREE_B2_WS"
+    pkg_name: ""
+    node_name: [""]
+    launch_file: ""
+    script_path: ""
+    launch_param: ""
+    script_param: ""
+
+na_localization:   # relocation
+    path: "/home/firefly/na_localization_lslidar"
+    pkg_name: "na_localization"
+    node_name: ["laserMapping"]
+    launch_file: "mapping_lslidar.launch"
+    script_path: ""
+    launch_param: ""
+    script_param: ""
+NR_Navigation:   # navigation
+    path: "/home/unitree/UNITREE_B2_WS"
+    pkg_name: "nav2"
+    node_name: ["amcl","bt_navigator","bt_navigator_navigate_through_poses_rclcpp_node","bt_navigator_navigate_to_pose_rclcpp_node","controller_server","global_costmap/global_costmap","local_costmap/local_costmap","map_server","nav2_container","planner_server","velocity_smoother","smoother_server","waypoint_follower"]
+    launch_file: "bringup.launch.py"
+    script_path: ""
+    launch_param: ""
+    script_param: ""
+

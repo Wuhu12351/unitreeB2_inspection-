@@ -1,0 +1,9 @@
+uint8 mode_raw
+uint8 implement_rpm
+uint8 implement_pressure
+uint8 engine_dtc_low
+uint8 engine_dtc_mid
+uint8 engine_dtc_high_fmi
+uint8 engine_dtc_extra
+uint8 battery_voltage
+
